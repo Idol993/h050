@@ -1,0 +1,12 @@
+import os
+
+DEFAULT_DPI = 300
+DEFAULT_LANG = "ch+en"
+DEFAULT_THREADS = 4
+LOW_CONFIDENCE_THRESHOLD = 0.6
+PARAGRAPH_SPACING_RATIO = 1.5
+
+SUPPORTED_LANGS = ["ch", "en", "ch+en"]
+
+POPPLER_PATH = os.environ.get("POPPLER_PATH", None)
+ERROR_LOG_FILE = "errors.log"
